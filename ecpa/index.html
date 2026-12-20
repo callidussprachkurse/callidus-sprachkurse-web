@@ -999,7 +999,7 @@ section em,.metall.hell{
       function u(el,val,unit){ if(el)el.textContent=val; }
       function upd(){
         var ms=new Date(DEADLINE)-new Date();
-        if(ms<=0){ if(box)box.classList.add('closed'); if(labEl)labEl.textContent='Applications are closed'; return; }
+        if(ms<=0){ if(box)box.classList.add('closed'); if(labEl)labEl.textContent='Applications are closed. Late applications are welcome and will be considered for future editions.'; return; }
         var days=Math.floor(ms/86400000);
         var hours=Math.floor(ms%86400000/3600000);
         var mins=Math.floor(ms%3600000/60000);
