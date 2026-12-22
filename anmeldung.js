@@ -278,13 +278,14 @@
     KINDER:   { label: "Kinderkurs",         preis: "365 €",   typ: "gruppe", kind: true },
     PULCINI:  { label: "Pulcini (4–7 Jahre)",  preis: "365 €",  typ: "gruppe", kind: true },
     BAMBINI:  { label: "Bambini (8–12 Jahre)", preis: "365 €",  typ: "gruppe", kind: true },
+    JUGEND:   { label: "Adolescenti (13–16 Jahre)", preis: "395 €", typ: "gruppe", kind: true },
     INTENSIV: { label: "Intensivkurs",       preis: "699 €",   typ: "gruppe" },
     SOMMER:   { label: "Sommerkurs",         preis: "699 €",   typ: "gruppe" },
     EINZEL:   { label: "Einzelunterricht",   preis: "1.399 €", typ: "einzel" }
   };
 
   // Gruppen-Kurse, die in der Kurswahl (generischer Einstieg) auswählbar sind
-  var GRUPPEN_WAHL = ["A1","A2","B1","B2","C1","C2","CILS","KULTUR","KONV","ONLINE","PULCINI","BAMBINI","INTENSIV","SOMMER","BUSINESS"];
+  var GRUPPEN_WAHL = ["A1","A2","B1","B2","C1","C2","CILS","KULTUR","KONV","ONLINE","PULCINI","BAMBINI","JUGEND","INTENSIV","SOMMER","BUSINESS"];
 
   // Kurs-Code aus dem Namen in der Preisliste ableiten
   function codeAusName(text) {
@@ -296,6 +297,7 @@
     if (t.indexOf("kultur") > -1) return "KULTUR";
     if (t.indexOf("online") > -1) return "ONLINE";
     if (t.indexOf("business") > -1) return "BUSINESS";
+    if (t.indexOf("adolescenti") > -1 || t.indexOf("jugend") > -1) return "JUGEND";
     if (t.indexOf("pulcini") > -1) return "PULCINI";
     if (t.indexOf("bambini") > -1) return "BAMBINI";
     if (t.indexOf("kinder") > -1) return "KINDER";
@@ -884,7 +886,7 @@
   var AGB_OK = "Hiermit bestätige ich, dass ich die allgemeinen Geschäftsbedingungen gelesen habe und mich darüber hinaus mit ihnen einverstanden erkläre.";
 
   function kategorie() {
-    var KAT = {A1:"A1",A2:"A2",B1:"B1",B2:"B2",C1:"C1",C2:"C2",CILS:"CILS",CILSC1:"CILS",KULTUR:"Sprach & Kultur",KONV:"Sprach & Kultur",URLAUB:"Sprach & Kultur",BUSINESS:"Business",KINDER:"Kinder Kultur und Sprach",PULCINI:"Kinder Kultur und Sprach",BAMBINI:"Kinder Kultur und Sprach",EINZEL:"Einzelunterricht"};
+    var KAT = {A1:"A1",A2:"A2",B1:"B1",B2:"B2",C1:"C1",C2:"C2",CILS:"CILS",CILSC1:"CILS",KULTUR:"Sprach & Kultur",KONV:"Sprach & Kultur",URLAUB:"Sprach & Kultur",BUSINESS:"Business",KINDER:"Kinder Kultur und Sprach",PULCINI:"Kinder Kultur und Sprach",BAMBINI:"Kinder Kultur und Sprach",JUGEND:"Kinder Kultur und Sprach",EINZEL:"Einzelunterricht"};
     if (KAT[st.kurs]) return KAT[st.kurs];
     var m = st.slot && /\b([ABC][12])\b/i.exec(st.slot.titel || "");
     if (m) return m[1].toUpperCase();
