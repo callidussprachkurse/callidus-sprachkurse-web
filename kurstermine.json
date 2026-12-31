@@ -189,17 +189,6 @@
       "plaetze_max": 8
     },
     {
-      "id": "online-a1-1-do-0701",
-      "kurs": "ONLINE",
-      "titel": "A1.1 · Online",
-      "tage": "Donnerstag",
-      "zeit": "19:00–21:00",
-      "start": "07.01.2027",
-      "plaetze_frei": 5,
-      "ort": "Online (Video)",
-      "plaetze_max": 6
-    },
-    {
       "id": "b2-2-fr-0801",
       "kurs": "B2",
       "titel": "B2.2",
@@ -215,7 +204,7 @@
       "kurs": "ONLINE",
       "titel": "A1.1 · Online",
       "tage": "Freitag",
-      "zeit": "16:00–18:00",
+      "zeit": "15:00–17:00",
       "start": "08.01.2027",
       "plaetze_frei": 6,
       "ort": "Online (Video)",
